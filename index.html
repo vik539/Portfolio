@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vikas Baluragi — Java Full Stack Developer</title>
+<meta name="description" content="Vikas Baluragi — Information Science &amp; Engineering graduate, Java Full Stack Developer. Portfolio featuring full-stack web apps and IoT-integrated systems.">
+<meta name="keywords" content="Vikas Baluragi, Java Developer, Full Stack Developer, React, Spring Boot, Portfolio, Bengaluru">
+<meta name="author" content="Vikas Baluragi">
+<meta name="theme-color" content="#0a0e12">
+
+<!-- Open Graph -->
+<meta property="og:title" content="Vikas Baluragi — Java Full Stack Developer">
+<meta property="og:description" content="Information Science &amp; Engineering graduate specializing in Java Full Stack Development.">
+<meta property="og:type" content="website">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ LOADER ============ -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader-stack">
+    <span class="loader-layer" style="--i:0"></span>
+    <span class="loader-layer" style="--i:1"></span>
+    <span class="loader-layer" style="--i:2"></span>
+  </div>
+  <p class="loader-text">compiling<span class="dots">...</span></p>
+</div>
+
+<!-- ============ SKIP LINK ============ -->
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<!-- ============ NAVBAR ============ -->
+<header class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="#hero" class="logo" aria-label="Vikas Baluragi — home">
+      <span class="logo-mark">VB</span>
+      <span class="logo-text">Vikas<em>.dev</em></span>
+    </a>
+
+    <nav class="nav-links" id="navLinks" aria-label="Primary">
+      <a href="#about" class="nav-link" data-nav>About</a>
+      <a href="#skills" class="nav-link" data-nav>Skills</a>
+      <a href="#experience" class="nav-link" data-nav>Experience</a>
+      <a href="#projects" class="nav-link" data-nav>Projects</a>
+      <a href="#education" class="nav-link" data-nav>Education</a>
+      <a href="#certifications" class="nav-link" data-nav>Certifications</a>
+      <a href="#achievements" class="nav-link" data-nav>Achievements</a>
+      <a href="#contact" class="nav-link" data-nav>Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+      <a href="/resume.pdf" download class="btn btn-ghost btn-sm">Resume</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="hero">
+    <div class="hero-bg" aria-hidden="true">
+      <div class="grid-lines"></div>
+      <div class="glow glow-teal"></div>
+      <div class="glow glow-amber"></div>
+    </div>
+
+    <div class="hero-inner container">
+      <div class="hero-copy" data-reveal>
+        <p class="eyebrow"><span class="pulse-dot"></span> Available for opportunities · Bengaluru, India</p>
+        <h1 class="hero-title">
+          Hi, I'm <span class="grad-text">Vikas Baluragi</span>
+        </h1>
+        <h2 class="hero-role">
+          <span id="typewriter" class="typewriter"></span><span class="caret">|</span>
+        </h2>
+        <p class="hero-intro">
+          Motivated Information Science and Engineering graduate (2026) building full-stack
+          web applications and database-driven systems with <strong>Java, React.js, and Spring Boot</strong>.
+          I enjoy turning academic ideas and internship work into working, scalable software —
+          including IoT-integrated solutions.
+        </p>
+        <div class="hero-actions">
+          <a href="/resume.pdf" download class="btn btn-primary">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 21h16"/></svg>
+            Download Resume
+          </a>
+          <a href="#contact" class="btn btn-outline">Contact Me</a>
+        </div>
+
+        <div class="hero-socials" aria-label="Social links">
+          <a href="mailto:vikasbalurgi58@gmail.com" aria-label="Email" title="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="19" height="19"><path d="M4 4h16v16H4z"/><path d="M4 6l8 7 8-7"/></svg></a>
+          <a href="https://linkedin.com/in/vikas-baluragi-871979372" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="19" height="19"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 11v5M8 8v.01M12 16v-3a2 2 0 1 1 4 0v3M12 13v3"/></svg></a>
+          <a href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub (add your profile link)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="19" height="19"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.03a9.4 9.4 0 0 1 5 0c1.91-1.3 2.75-1.03 2.75-1.03.55 1.38.2 2.4.1 2.65.64.7 1.03 1.6 1.03 2.69 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg></a>
+        </div>
+      </div>
+
+      <div class="hero-visual" data-reveal data-reveal-delay="1">
+        <div class="stack-frame">
+          <div class="profile-ring">
+            <img src="/profile.jpg" alt="Portrait of Vikas Baluragi" class="profile-img" width="280" height="280">
+          </div>
+          <div class="stack-layer layer-frontend" style="--d:0">
+            <span class="stack-dot"></span> Frontend
+          </div>
+          <div class="stack-layer layer-backend" style="--d:1">
+            <span class="stack-dot"></span> Backend
+          </div>
+          <div class="stack-layer layer-database" style="--d:2">
+            <span class="stack-dot"></span> Database
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <a href="#about" class="scroll-cue" aria-label="Scroll to About section">
+      <span></span>
+    </a>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="section" id="about">
+    <div class="container">
+      <p class="section-eyebrow">01 · Introduction</p>
+      <h2 class="section-title">About Me</h2>
+
+      <div class="about-grid">
+        <div class="about-text" data-reveal>
+          <h3>Career Objective</h3>
+          <p>
+            To apply strong technical and problem-solving abilities as an entry-level software
+            developer, delivering innovative and scalable software solutions while continuously
+            growing as a Java Full Stack Engineer.
+          </p>
+
+          <h3>Professional Summary</h3>
+          <p>
+            Motivated Information Science and Engineering graduate (2026) with hands-on experience
+            in Java Full Stack Development — including HTML, CSS, JavaScript, React.js, SQL, JDBC,
+            Hibernate, Spring, and Spring Boot. Skilled in building full-stack web applications,
+            database-driven systems, and IoT-integrated solutions through academic and internship projects.
+          </p>
+
+          <h3>Personal Introduction</h3>
+          <p>
+            Based in Bengaluru, Karnataka, I completed my schooling at Excellent English Medium School
+            and pre-university at Disha PU Science College before pursuing my B.E. in Information
+            Science and Engineering at East West Institute of Technology. I'm fluent in English,
+            Kannada, and Hindi, and I enjoy learning new frameworks by building real, working projects.
+          </p>
+        </div>
+
+        <div class="about-facts" data-reveal data-reveal-delay="1">
+          <div class="fact-card">
+            <span class="fact-num">2026</span>
+            <span class="fact-label">Graduating Year</span>
+          </div>
+          <div class="fact-card">
+            <span class="fact-num">3</span>
+            <span class="fact-label">Full-Stack &amp; IoT Projects</span>
+          </div>
+          <div class="fact-card">
+            <span class="fact-num">3</span>
+            <span class="fact-label">Languages Spoken</span>
+          </div>
+          <div class="fact-card">
+            <span class="fact-num">1</span>
+            <span class="fact-label">Industry Certification</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SKILLS ============ -->
+  <section class="section section-alt" id="skills">
+    <div class="container">
+      <p class="section-eyebrow">02 · Toolbox</p>
+      <h2 class="section-title">Skills</h2>
+      <p class="section-lead">Technologies and tools I use to design, build, and ship full-stack applications.</p>
+
+      <div class="skills-grid">
+
+        <div class="skill-card" data-reveal>
+          <div class="skill-head"><span class="skill-icon">◧</span><h3>Frontend</h3></div>
+          <ul class="skill-list">
+            <li><span>HTML5</span><div class="bar"><i style="--w:90%"></i></div></li>
+            <li><span>CSS3</span><div class="bar"><i style="--w:85%"></i></div></li>
+            <li><span>JavaScript</span><div class="bar"><i style="--w:80%"></i></div></li>
+            <li><span>React.js</span><div class="bar"><i style="--w:75%"></i></div></li>
+          </ul>
+        </div>
+
+        <div class="skill-card" data-reveal data-reveal-delay="1">
+          <div class="skill-head"><span class="skill-icon">⚙</span><h3>Backend</h3></div>
+          <ul class="skill-list">
+            <li><span>Java</span><div class="bar"><i style="--w:88%"></i></div></li>
+            <li><span>Spring</span><div class="bar"><i style="--w:78%"></i></div></li>
+            <li><span>Spring Boot</span><div class="bar"><i style="--w:80%"></i></div></li>
+            <li><span>JDBC / Hibernate</span><div class="bar"><i style="--w:78%"></i></div></li>
+          </ul>
+        </div>
+
+        <div class="skill-card" data-reveal data-reveal-delay="2">
+          <div class="skill-head"><span class="skill-icon">▤</span><h3>Database</h3></div>
+          <ul class="skill-list">
+            <li><span>SQL</span><div class="bar"><i style="--w:82%"></i></div></li>
+            <li><span>Schema Design</span><div class="bar"><i style="--w:70%"></i></div></li>
+            <li><span>Hibernate ORM</span><div class="bar"><i style="--w:75%"></i></div></li>
+          </ul>
+        </div>
+
+        <div class="skill-card" data-reveal>
+          <div class="skill-head"><span class="skill-icon">✦</span><h3>Tools</h3></div>
+          <ul class="skill-list">
+            <li><span>GitHub</span><div class="bar"><i style="--w:80%"></i></div></li>
+            <li><span>Eclipse</span><div class="bar"><i style="--w:78%"></i></div></li>
+            <li><span>IntelliJ IDEA</span><div class="bar"><i style="--w:78%"></i></div></li>
+            <li><span>VS Code</span><div class="bar"><i style="--w:85%"></i></div></li>
+          </ul>
+        </div>
+
+        <div class="skill-card" data-reveal data-reveal-delay="1">
+          <div class="skill-head"><span class="skill-icon">✓</span><h3>Testing</h3></div>
+          <ul class="skill-list">
+            <li><span>Manual / Functional Testing</span><div class="bar"><i style="--w:65%"></i></div></li>
+            <li><span>Debugging &amp; Troubleshooting</span><div class="bar"><i style="--w:75%"></i></div></li>
+          </ul>
+        </div>
+
+        <div class="skill-card" data-reveal data-reveal-delay="2">
+          <div class="skill-head"><span class="skill-icon">🌐</span><h3>Other Skills</h3></div>
+          <ul class="skill-list">
+            <li><span>English</span><div class="bar"><i style="--w:95%"></i></div></li>
+            <li><span>Kannada</span><div class="bar"><i style="--w:95%"></i></div></li>
+            <li><span>Hindi</span><div class="bar"><i style="--w:90%"></i></div></li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ EXPERIENCE ============ -->
+  <section class="section" id="experience">
+    <div class="container">
+      <p class="section-eyebrow">03 · Journey</p>
+      <h2 class="section-title">Experience</h2>
+
+      <div class="timeline">
+        <div class="tl-item" data-reveal>
+          <div class="tl-dot"></div>
+          <div class="tl-content">
+            <span class="tl-date">Apr 2026 – May 2026</span>
+            <h3>Full Stack Development Intern — YatraSafar (Trip Booking App)</h3>
+            <p>Internship Project</p>
+            <ul>
+              <li>Engineered a full-stack trip booking web application enabling users to search destinations and book trips online.</li>
+              <li>Designed backend services for package viewing and customer management, streamlining the end-to-end trip planning experience.</li>
+              <li>Built responsive front-end components to enhance usability across devices.</li>
+            </ul>
+            <div class="tag-row">
+              <span class="tag">React.js</span><span class="tag">Spring Boot</span><span class="tag">SQL</span><span class="tag">HTML/CSS/JS</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="tl-item" data-reveal data-reveal-delay="1">
+          <div class="tl-dot"></div>
+          <div class="tl-content">
+            <span class="tl-date">Aug 2025 – Oct 2025</span>
+            <h3>Developer — Intelligent Control Shed (Poultry Farm IoT System)</h3>
+            <p>Academic / IoT Project</p>
+            <ul>
+              <li>Built an IoT-based monitoring system to automatically track temperature, humidity, and food/water supply.</li>
+              <li>Improved farm management efficiency by reducing manual monitoring and maintaining optimal environmental conditions.</li>
+            </ul>
+            <div class="tag-row">
+              <span class="tag">Java</span><span class="tag">Embedded Systems</span><span class="tag">IoT</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="tl-item" data-reveal data-reveal-delay="2">
+          <div class="tl-dot"></div>
+          <div class="tl-content">
+            <span class="tl-date">Oct 2024 – Nov 2024</span>
+            <h3>Developer — Grocery System Management</h3>
+            <p>Academic Project</p>
+            <ul>
+              <li>Developed a grocery management system with a Hibernate-based persistence layer to manage stock, billing, and customer records.</li>
+              <li>Implemented JDBC and Hibernate for efficient database connectivity supporting inventory and sales records.</li>
+              <li>Automated bill generation and inventory tracking, reducing manual effort in supermarket operations.</li>
+            </ul>
+            <div class="tag-row">
+              <span class="tag">Java</span><span class="tag">Hibernate</span><span class="tag">JDBC</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROJECTS ============ -->
+  <section class="section section-alt" id="projects">
+    <div class="container">
+      <p class="section-eyebrow">04 · Selected Work</p>
+      <h2 class="section-title">Projects</h2>
+
+      <div class="projects-grid">
+
+        <article class="project-card" data-reveal>
+          <div class="project-media" aria-hidden="true">
+            <div class="media-glyph">🧳</div>
+          </div>
+          <div class="project-body">
+            <h3>YatraSafar — Trip Booking App</h3>
+            <p class="project-desc">
+              A full-stack trip booking web application enabling users to search destinations
+              and book trips online, with backend services for package viewing and customer management.
+            </p>
+            <ul class="feature-list">
+              <li>Destination search &amp; online trip booking</li>
+              <li>Backend package &amp; customer management services</li>
+              <li>Responsive UI across devices</li>
+            </ul>
+            <div class="tag-row">
+              <span class="tag">React.js</span><span class="tag">Spring Boot</span><span class="tag">SQL</span>
+            </div>
+            <div class="project-actions">
+              <a href="https://github.com/" target="_blank" rel="noopener" class="btn btn-sm btn-outline">GitHub</a>
+              <span class="btn btn-sm btn-disabled" title="Not publicly deployed">Live Demo — N/A</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-reveal data-reveal-delay="1">
+          <div class="project-media" aria-hidden="true">
+            <div class="media-glyph">🛒</div>
+          </div>
+          <div class="project-body">
+            <h3>Grocery System Management</h3>
+            <p class="project-desc">
+              A Java-based grocery management system with a Hibernate persistence layer to manage
+              stock, billing, and customer records, automating bills and inventory tracking.
+            </p>
+            <ul class="feature-list">
+              <li>Automated bill generation</li>
+              <li>Inventory &amp; stock tracking</li>
+              <li>JDBC + Hibernate database connectivity</li>
+            </ul>
+            <div class="tag-row">
+              <span class="tag">Java</span><span class="tag">Hibernate</span><span class="tag">JDBC</span>
+            </div>
+            <div class="project-actions">
+              <a href="https://github.com/" target="_blank" rel="noopener" class="btn btn-sm btn-outline">GitHub</a>
+              <span class="btn btn-sm btn-disabled" title="Not publicly deployed">Live Demo — N/A</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-reveal data-reveal-delay="2">
+          <div class="project-media" aria-hidden="true">
+            <div class="media-glyph">🐔</div>
+          </div>
+          <div class="project-body">
+            <h3>Intelligent Control Shed — Poultry Farm</h3>
+            <p class="project-desc">
+              An IoT-based monitoring system using Java and embedded systems to automatically
+              track temperature, humidity, and food/water supply in poultry farms.
+            </p>
+            <ul class="feature-list">
+              <li>Automated environmental monitoring</li>
+              <li>Reduced manual farm supervision</li>
+              <li>Java + embedded systems integration</li>
+            </ul>
+            <div class="tag-row">
+              <span class="tag">Java</span><span class="tag">IoT</span><span class="tag">Embedded Systems</span>
+            </div>
+            <div class="project-actions">
+              <a href="https://github.com/" target="_blank" rel="noopener" class="btn btn-sm btn-outline">GitHub</a>
+              <span class="btn btn-sm btn-disabled" title="Not publicly deployed">Live Demo — N/A</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ EDUCATION ============ -->
+  <section class="section" id="education">
+    <div class="container">
+      <p class="section-eyebrow">05 · Background</p>
+      <h2 class="section-title">Education</h2>
+
+      <div class="timeline">
+        <div class="tl-item" data-reveal>
+          <div class="tl-dot"></div>
+          <div class="tl-content">
+            <span class="tl-date">2022 – 2026</span>
+            <h3>B.E. in Information Science and Engineering</h3>
+            <p>East West Institute of Technology, Bengaluru, India</p>
+          </div>
+        </div>
+        <div class="tl-item" data-reveal data-reveal-delay="1">
+          <div class="tl-dot"></div>
+          <div class="tl-content">
+            <span class="tl-date">2020 – 2022</span>
+            <h3>Pre-University (PUC), Science</h3>
+            <p>Disha PU Science College, Kalaburagi, India</p>
+          </div>
+        </div>
+        <div class="tl-item" data-reveal data-reveal-delay="2">
+          <div class="tl-dot"></div>
+          <div class="tl-content">
+            <span class="tl-date">2019 – 2020</span>
+            <h3>SSLC</h3>
+            <p>Excellent English Medium School, Vijayapura, India</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CERTIFICATIONS ============ -->
+  <section class="section section-alt" id="certifications">
+    <div class="container">
+      <p class="section-eyebrow">06 · Credentials</p>
+      <h2 class="section-title">Certifications</h2>
+
+      <div class="cert-grid">
+        <div class="cert-card" data-reveal>
+          <span class="cert-badge">🎓</span>
+          <h3>Ethnotech Certification</h3>
+          <p>Web Technology, Bootstrap, Azure &amp; Cyber Security</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ACHIEVEMENTS ============ -->
+  <section class="section" id="achievements">
+    <div class="container">
+      <p class="section-eyebrow">07 · Milestones</p>
+      <h2 class="section-title">Achievements</h2>
+
+      <div class="achieve-grid">
+        <div class="achieve-card" data-reveal>
+          <span class="achieve-icon">🏗️</span>
+          <h3>Full-Stack Delivery</h3>
+          <p>Designed and delivered a complete trip-booking application end-to-end during a live internship — from UI to backend services.</p>
+        </div>
+        <div class="achieve-card" data-reveal data-reveal-delay="1">
+          <span class="achieve-icon">📡</span>
+          <h3>IoT Integration</h3>
+          <p>Built an embedded, sensor-driven monitoring system for real-world poultry farm environmental control.</p>
+        </div>
+        <div class="achieve-card" data-reveal data-reveal-delay="2">
+          <span class="achieve-icon">📜</span>
+          <h3>Multi-Domain Certification</h3>
+          <p>Certified across Web Technology, Bootstrap, Azure, and Cyber Security through Ethnotech.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="section section-alt" id="contact">
+    <div class="container">
+      <p class="section-eyebrow">08 · Get in Touch</p>
+      <h2 class="section-title">Contact</h2>
+      <p class="section-lead">Open to entry-level Software Developer roles — let's talk about how I can contribute to your team.</p>
+
+      <div class="contact-grid">
+        <div class="contact-info" data-reveal>
+          <a href="mailto:vikasbalurgi58@gmail.com" class="contact-row">
+            <span class="contact-ic">✉</span>
+            <div><span class="contact-label">Email</span><span class="contact-val">vikasbalurgi58@gmail.com</span></div>
+          </a>
+          <a href="tel:+917899472853" class="contact-row">
+            <span class="contact-ic">☎</span>
+            <div><span class="contact-label">Phone</span><span class="contact-val">+91 78994 72853</span></div>
+          </a>
+          <a href="https://linkedin.com/in/vikas-baluragi-871979372" target="_blank" rel="noopener" class="contact-row">
+            <span class="contact-ic">in</span>
+            <div><span class="contact-label">LinkedIn</span><span class="contact-val">vikas-baluragi-871979372</span></div>
+          </a>
+          <a href="https://github.com/" target="_blank" rel="noopener" class="contact-row">
+            <span class="contact-ic">gh</span>
+            <div><span class="contact-label">GitHub</span><span class="contact-val">Add your profile link</span></div>
+          </a>
+          <div class="contact-row contact-row-static">
+            <span class="contact-ic">📍</span>
+            <div><span class="contact-label">Location</span><span class="contact-val">Bengaluru, Karnataka, India</span></div>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm" data-reveal data-reveal-delay="1" novalidate>
+          <div class="form-row">
+            <label for="cf-name">Name</label>
+            <input type="text" id="cf-name" name="name" placeholder="Your full name" required autocomplete="name">
+          </div>
+          <div class="form-row">
+            <label for="cf-email">Email</label>
+            <input type="email" id="cf-email" name="email" placeholder="you@example.com" required autocomplete="email">
+          </div>
+          <div class="form-row">
+            <label for="cf-subject">Subject</label>
+            <input type="text" id="cf-subject" name="subject" placeholder="What's this about?">
+          </div>
+          <div class="form-row">
+            <label for="cf-message">Message</label>
+            <textarea id="cf-message" name="message" rows="5" placeholder="Tell me about the opportunity..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+          <p class="form-note" id="formNote" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <span class="logo-mark small">VB</span>
+      <span>Vikas Baluragi</span>
+    </div>
+
+    <div class="footer-socials" aria-label="Social media">
+      <a href="mailto:vikasbalurgi58@gmail.com" aria-label="Email">✉</a>
+      <a href="https://linkedin.com/in/vikas-baluragi-871979372" target="_blank" rel="noopener" aria-label="LinkedIn">in</a>
+      <a href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub">gh</a>
+    </div>
+
+    <p class="footer-copy">© <span id="year"></span> Vikas Baluragi. All rights reserved.</p>
+  </div>
+</footer>
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top">
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>
